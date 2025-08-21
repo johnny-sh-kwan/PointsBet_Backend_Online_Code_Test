@@ -9,3 +9,12 @@ For candidates, please follow the below points to complete the test:
 - Once complete your solution, please submit the codebase to your GitHub and share the public link with our HR team
 
 Thank you for completing the code test with PointsBet.
+
+
+## My Improvements
+
+Fix spelling of method name  
+Use string.Join() with linq  
+Because it's now 1 line, can use expression-bodied method  
+Add optional custom separator parameter with default value of ", "  
+Add unit tests: happy-path, empty list, empty quote.  In combination with 
