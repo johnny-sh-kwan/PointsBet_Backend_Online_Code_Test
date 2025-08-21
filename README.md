@@ -17,4 +17,4 @@ Fix spelling of method name
 Use string.Join() with linq  
 Because it's now 1 line, can use expression-bodied method  
 Add optional custom separator parameter with default value of ", "  
-Add unit tests: happy-path, empty list, empty quote.  In combination with 
+Add unit tests: happy-path, empty list, empty quote; In combination with default and custom separator.
